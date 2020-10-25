@@ -1,0 +1,2 @@
+Welcome to the vegogo wiki!
+This is basically just a sum up of what it is. We created a website where our intention behind it was to have a way to connect local farmers with end users, unfortunately we couldn't get everything working the way we wanted but we are still very happy that we learned a lot from this experience. In order to check what we done just extract the .rar file and open the index.html file.
